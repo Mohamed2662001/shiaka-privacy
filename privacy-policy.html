@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية — شياكة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1A1A2E;
+    --ink-soft: #4A4A63;
+    --muted: #7A7A93;
+    --hairline: #E8E4F0;
+    --paper: #FBFAFD;
+    --card: #FFFFFF;
+    --purple-1: #A340FF;
+    --purple-2: #E326FF;
+    --gold: #C9A24B;
+    --gold-soft: #F3E9D2;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Tajawal', sans-serif;
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ---------- Header ---------- */
+  .hero {
+    position: relative;
+    padding: 72px 24px 96px;
+    background: linear-gradient(135deg, #17071F 0%, #2B0A3D 45%, #4A0F63 100%);
+    color: #fff;
+    overflow: hidden;
+    text-align: center;
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(circle at 20% 20%, rgba(163,64,255,0.35), transparent 40%),
+      radial-gradient(circle at 85% 15%, rgba(227,38,255,0.25), transparent 45%),
+      radial-gradient(circle at 50% 100%, rgba(201,162,75,0.18), transparent 50%);
+    pointer-events: none;
+  }
+
+  .mark {
+    position: relative;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 28px;
+  }
+
+  .eyebrow {
+    position: relative;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    color: var(--gold-soft);
+    text-transform: uppercase;
+    font-weight: 700;
+    margin: 0 0 14px;
+  }
+
+  .hero h1 {
+    position: relative;
+    font-family: 'Amiri', serif;
+    font-weight: 700;
+    font-size: clamp(30px, 5vw, 46px);
+    margin: 0 0 16px;
+  }
+
+  .hero p.lead {
+    position: relative;
+    max-width: 560px;
+    margin: 0 auto;
+    color: #D9CFE8;
+    font-size: 16px;
+    font-weight: 300;
+  }
+
+  .hero .updated {
+    position: relative;
+    display: inline-block;
+    margin-top: 28px;
+    padding: 8px 20px;
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: 999px;
+    font-size: 13px;
+    color: #EDE3F7;
+    background: rgba(255,255,255,0.06);
+  }
+
+  /* ---------- Layout ---------- */
+  .wrap {
+    max-width: 880px;
+    margin: -48px auto 0;
+    padding: 0 20px 100px;
+    position: relative;
+  }
+
+  .card {
+    background: var(--card);
+    border-radius: 24px;
+    box-shadow: 0 30px 60px -30px rgba(74,15,99,0.25), 0 2px 8px rgba(0,0,0,0.03);
+    padding: 8px;
+  }
+
+  .toc {
+    padding: 32px 32px 12px;
+  }
+
+  .toc h2 {
+    font-family: 'Amiri', serif;
+    font-size: 15px;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin: 0 0 18px;
+    font-weight: 700;
+  }
+
+  .toc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 24px;
+  }
+
+  .toc a {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--ink-soft);
+    font-size: 14.5px;
+    padding: 6px 0;
+    border-bottom: 1px dashed transparent;
+    transition: color .15s ease, border-color .15s ease;
+  }
+
+  .toc a:hover { color: var(--purple-1); border-color: var(--purple-1); }
+
+  .toc a .num {
+    font-family: 'Amiri', serif;
+    color: var(--gold);
+    font-weight: 700;
+    font-size: 15px;
+    min-width: 20px;
+  }
+
+  main { padding: 8px 32px 40px; }
+
+  section {
+    padding: 40px 0;
+    border-top: 1px solid var(--hairline);
+  }
+  section:first-of-type { border-top: none; padding-top: 24px; }
+
+  .section-head {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+
+  .section-head .badge {
+    flex: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--purple-1), var(--purple-2));
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Amiri', serif;
+    font-weight: 700;
+    font-size: 17px;
+  }
+
+  h2 {
+    font-family: 'Amiri', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0;
+  }
+
+  h3 {
+    font-family: 'Tajawal', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--ink);
+    margin: 24px 0 8px;
+  }
+
+  p { color: var(--ink-soft); font-size: 15.5px; margin: 0 0 14px; }
+
+  ul { margin: 0 0 14px; padding-inline-start: 20px; color: var(--ink-soft); font-size: 15.5px; }
+  li { margin-bottom: 8px; }
+  li::marker { color: var(--gold); }
+
+  .grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+    margin: 18px 0 6px;
+  }
+
+  .data-card {
+    background: var(--paper);
+    border: 1px solid var(--hairline);
+    border-radius: 16px;
+    padding: 18px;
+  }
+
+  .data-card h4 {
+    margin: 0 0 6px;
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .data-card h4::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--purple-1), var(--purple-2));
+    flex: none;
+  }
+
+  .data-card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+
+  .note {
+    background: var(--gold-soft);
+    border-radius: 14px;
+    padding: 16px 18px;
+    font-size: 14px;
+    color: #6B5A28;
+    margin: 8px 0 6px;
+  }
+
+  .note strong { color: #4A3D1A; }
+
+  footer {
+    text-align: center;
+    padding: 40px 20px 0;
+  }
+
+  footer .contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, var(--purple-1), var(--purple-2));
+    color: #fff;
+    padding: 14px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 15px;
+    box-shadow: 0 14px 30px -12px rgba(163,64,255,0.55);
+  }
+
+  footer .fine {
+    margin-top: 22px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+
+  @media (max-width: 620px) {
+    .toc ol { grid-template-columns: 1fr; }
+    main, .toc { padding-left: 20px; padding-right: 20px; }
+  }
+
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--purple-1);
+    outline-offset: 2px;
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="mark" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="gPurple" x1="0" y1="0" x2="100" y2="100">
+        <stop offset="0%" stop-color="#A340FF"/>
+        <stop offset="100%" stop-color="#E326FF"/>
+      </linearGradient>
+      <linearGradient id="gGold" x1="0" y1="0" x2="100" y2="0">
+        <stop offset="0%" stop-color="#E9CE8F"/>
+        <stop offset="100%" stop-color="#B4893A"/>
+      </linearGradient>
+    </defs>
+    <path d="M78 22c-8 12-24 14-34 8-3 6 2 12 9 10 12-4 26-6 25-18z" fill="url(#gPurple)"/>
+    <path d="M22 78c8-12 24-14 34-8 3-6-2-12-9-10-12 4-26 6-25 18z" fill="url(#gPurple)"/>
+    <path d="M70 30c-14 20-42 14-42 32 0 10 10 16 20 12-8-6-6-16 4-20 12-5 22-12 18-24z" fill="url(#gGold)"/>
+  </svg>
+  <p class="eyebrow">شياكة · Shiaka</p>
+  <h1>سياسة الخصوصية</h1>
+  <p class="lead">نوضح هنا ما هي البيانات التي نجمعها منك عند استخدام تطبيقَي شياكة (للمستخدم والتاجر)، وكيف نستخدمها ونحميها.</p>
+  <span class="updated">آخر تحديث: 28 يوليو 2026</span>
+</header>
+
+<div class="wrap">
+  <div class="card">
+
+    <nav class="toc" aria-label="محتويات الصفحة">
+      <h2>محتويات السياسة</h2>
+      <ol>
+        <li><a href="#intro"><span class="num">١</span> من نحن</a></li>
+        <li><a href="#data"><span class="num">٢</span> البيانات التي نجمعها</a></li>
+        <li><a href="#use"><span class="num">٣</span> كيف نستخدم بياناتك</a></li>
+        <li><a href="#share"><span class="num">٤</span> مشاركة البيانات</a></li>
+        <li><a href="#security"><span class="num">٥</span> التخزين والأمان</a></li>
+        <li><a href="#retention"><span class="num">٦</span> مدة الاحتفاظ بالبيانات</a></li>
+        <li><a href="#rights"><span class="num">٧</span> حقوقك على بياناتك</a></li>
+        <li><a href="#children"><span class="num">٨</span> خصوصية الأطفال</a></li>
+        <li><a href="#changes"><span class="num">٩</span> تحديثات هذه السياسة</a></li>
+        <li><a href="#contact"><span class="num">١٠</span> تواصل معنا</a></li>
+      </ol>
+    </nav>
+
+    <main>
+
+      <section id="intro">
+        <div class="section-head"><span class="badge">١</span><h2>من نحن</h2></div>
+        <p>
+          شياكة منصة تجارة إلكترونية محلية تربط المستخدمين بالمحلات القريبة منهم في منطقة مرصفا وبنها، عبر تطبيقين
+          منفصلين: تطبيق المستخدم للتسوق، وتطبيق التاجر لإدارة المتجر. تنطبق هذه السياسة على كلا التطبيقين، وتوضح
+          التزامنا بحماية بياناتك الشخصية عند استخدامك لأي منهما.
+        </p>
+      </section>
+
+      <section id="data">
+        <div class="section-head"><span class="badge">٢</span><h2>البيانات التي نجمعها</h2></div>
+        <p>نجمع فقط البيانات اللازمة لتشغيل الخدمة بالشكل الصحيح، وتشمل:</p>
+
+        <div class="grid-cards">
+          <div class="data-card">
+            <h4>بيانات الحساب</h4>
+            <p>الاسم الكامل، رقم الهاتف، البريد الإلكتروني، تاريخ الميلاد، الجنس (اختياري)، الصورة الشخصية.</p>
+          </div>
+          <div class="data-card">
+            <h4>بيانات الموقع والعنوان</h4>
+            <p>المنطقة، تفاصيل الشارع، العناوين المحفوظة لأغراض التوصيل فقط.</p>
+          </div>
+          <div class="data-card">
+            <h4>بيانات الطلبات</h4>
+            <p>سجل المشتريات، المنتجات، طريقة الدفع المفضّلة (كاش، إنستاباي، فودافون كاش)، ملاحظات الطلب.</p>
+          </div>
+          <div class="data-card">
+            <h4>بيانات المتجر (للتجار)</h4>
+            <p>اسم المتجر، وصفه، شعاره، صور المنتجات، أرقام التواصل، مواعيد العمل، حسابات التواصل الاجتماعي.</p>
+          </div>
+          <div class="data-card">
+            <h4>بيانات الاستخدام</h4>
+            <p>المنتجات والمتاجر التي تمت زيارتها أو حفظها، لتحسين تجربة التصفح والتوصيات.</p>
+          </div>
+          <div class="data-card">
+            <h4>معرّف الجهاز (للزوار)</h4>
+            <p>معرّف عشوائي غير شخصي يُخزَّن على جهازك فقط لإحصاء المشاهدات دون الحاجة لتسجيل الدخول.</p>
+          </div>
+        </div>
+
+        <div class="note">
+          <strong>ملاحظة:</strong> لا نطلب أو نخزّن أي بيانات بطاقات ائتمانية داخل التطبيق — الدفع يتم نقداً عند
+          الاستلام أو عبر تطبيقات دفع خارجية مباشرة بين المستخدم والتاجر.
+        </div>
+      </section>
+
+      <section id="use">
+        <div class="section-head"><span class="badge">٣</span><h2>كيف نستخدم بياناتك</h2></div>
+        <ul>
+          <li>إنشاء حسابك وإدارة تسجيل الدخول بأمان.</li>
+          <li>عرض المتاجر والمنتجات القريبة منك.</li>
+          <li>معالجة طلباتك وحساب رسوم التوصيل وفق منطقتك.</li>
+          <li>تمكين التاجر من إدارة متجره ومنتجاته وطلباته.</li>
+          <li>التواصل معك بخصوص حالة طلباتك أو الشكاوى المقدَّمة.</li>
+          <li>تحسين الخدمة عبر فهم أكثر المنتجات والمتاجر مشاهدة، بشكل مجمّع وغير مرتبط بهويتك عند الإمكان.</li>
+        </ul>
+      </section>
+
+      <section id="share">
+        <div class="section-head"><span class="badge">٤</span><h2>مشاركة البيانات</h2></div>
+        <p>لا نبيع بياناتك لأي طرف ثالث. تتم مشاركة بيانات محدودة فقط في الحالات التالية:</p>
+        <ul>
+          <li>يرى التاجر بيانات التواصل والعنوان الخاصة بالطلب الذي قدّمته لديه فقط، وليس كل بياناتك.</li>
+          <li>نستخدم مزوّد بنية تحتية آمن (Supabase) لتخزين البيانات ومعالجتها نيابة عنا، بموجب اتفاقيات حماية بيانات معتمدة.</li>
+          <li>قد نُفصح عن بيانات محدودة إذا طلبت ذلك جهة رسمية مختصة بموجب القانون.</li>
+        </ul>
+      </section>
+
+      <section id="security">
+        <div class="section-head"><span class="badge">٥</span><h2>التخزين والأمان</h2></div>
+        <p>
+          تُخزَّن بياناتك على خوادم مشفّرة، وتُحمى قاعدة البيانات بقواعد وصول صارمة (Row Level Security) تضمن أن كل
+          مستخدم يرى بياناته الخاصة فقط، وأن التاجر يرى بيانات متجره وطلباته فقط. نعمل باستمرار على تحديث هذه
+          الإجراءات لمواكبة أفضل ممارسات الأمان.
+        </p>
+      </section>
+
+      <section id="retention">
+        <div class="section-head"><span class="badge">٦</span><h2>مدة الاحتفاظ بالبيانات</h2></div>
+        <p>
+          نحتفظ ببيانات حسابك طالما ظل نشطاً على المنصة. عند حذف حسابك، تُحذف بياناتك الشخصية خلال مدة معقولة، باستثناء
+          البيانات التي يلزم الاحتفاظ بها لأغراض محاسبية أو قانونية (مثل سجلات الطلبات المكتملة).
+        </p>
+      </section>
+
+      <section id="rights">
+        <div class="section-head"><span class="badge">٧</span><h2>حقوقك على بياناتك</h2></div>
+        <p>يحق لك في أي وقت:</p>
+        <ul>
+          <li>الاطلاع على البيانات التي نحتفظ بها عنك.</li>
+          <li>تصحيح أي بيانات غير دقيقة من داخل التطبيق مباشرة.</li>
+          <li>طلب حذف حسابك وبياناتك المرتبطة به.</li>
+          <li>الاعتراض على استخدام بياناتك لأغراض معينة عبر التواصل معنا.</li>
+        </ul>
+      </section>
+
+      <section id="children">
+        <div class="section-head"><span class="badge">٨</span><h2>خصوصية الأطفال</h2></div>
+        <p>
+          تطبيقات شياكة غير موجَّهة للأطفال دون سن 16 عاماً، ولا نجمع عن قصد بيانات من أشخاص في هذه الفئة العمرية.
+          إذا تبيّن لنا حدوث ذلك، سنقوم بحذف البيانات فور علمنا بها.
+        </p>
+      </section>
+
+      <section id="changes">
+        <div class="section-head"><span class="badge">٩</span><h2>تحديثات هذه السياسة</h2></div>
+        <p>
+          قد نُحدّث هذه السياسة من وقت لآخر لمواكبة تطور الخدمة. سيظهر تاريخ آخر تحديث أعلى الصفحة دائماً، وننصحك
+          بمراجعتها بشكل دوري.
+        </p>
+      </section>
+
+      <section id="contact">
+        <div class="section-head"><span class="badge">١٠</span><h2>تواصل معنا</h2></div>
+        <p>لأي استفسار يخص بياناتك أو هذه السياسة، يسعدنا تواصلك معنا مباشرة عبر البريد الإلكتروني.</p>
+      </section>
+
+    </main>
+  </div>
+
+  <footer>
+    <a class="contact" href="mailto:ceoofshiaka@gmail.com">راسلنا: ceoofshiaka@gmail.com</a>
+    <p class="fine">© 2026 شياكة (Shiaka). جميع الحقوق محفوظة.</p>
+  </footer>
+</div>
+
+</body>
+</html>
